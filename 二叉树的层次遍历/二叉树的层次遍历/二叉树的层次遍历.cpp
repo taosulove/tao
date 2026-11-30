@@ -14,10 +14,9 @@ typedef struct {
     QueuePtr front, rear;
 } LinkQueue;
 
-/* 1. 按先序序列创建二叉树，# 表示空树 */
 BiTree CreateBiTree(void) {
     char ch;
-    scanf_s(" %c", &ch);   // 前面的空格用于跳过换行和空白字符
+    scanf_s(" %c", &ch);   
 
     if (ch == '#') {
         return NULL;
@@ -35,7 +34,6 @@ BiTree CreateBiTree(void) {
     return T;
 }
 
-/* 初始化队列 */
 void InitQueue(LinkQueue* Q) {
     Q->front = Q->rear = (QueuePtr)malloc(sizeof(QNode));
     if (!Q->front) {
@@ -76,7 +74,7 @@ BiTree DeQueue(LinkQueue* Q) {
     return T;
 }
 
-/* 2. 利用队列进行层次遍历 */
+/* 利用队列进行层次遍历 */
 void LevelOrder(BiTree T) {
     LinkQueue Q;
     InitQueue(&Q);
@@ -101,7 +99,7 @@ void LevelOrder(BiTree T) {
     free(Q.front);
 }
 
-/* 3. 统计二叉树结点总数 */
+/* 统计二叉树结点总数 */
 int CountNodes(BiTree T) {
     if (!T) {
         return 0;
@@ -110,7 +108,7 @@ int CountNodes(BiTree T) {
     return CountNodes(T->lchild) + CountNodes(T->rchild) + 1;
 }
 
-/* 4. 统计叶子结点总数 */
+/* 统计叶子结点总数 */
 int CountLeaves(BiTree T) {
     if (!T) {
         return 0;
@@ -123,7 +121,7 @@ int CountLeaves(BiTree T) {
     return CountLeaves(T->lchild) + CountLeaves(T->rchild);
 }
 
-/* 5. 计算二叉树深度：空树深度为 0，根结点深度为 1 */
+/* 计算二叉树深度：空树深度为 0，根结点深度为 1 */
 int TreeDepth(BiTree T) {
     if (!T) {
         return 0;

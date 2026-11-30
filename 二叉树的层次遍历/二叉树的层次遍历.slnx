@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="二叉树的层次遍历/二叉树的层次遍历.vcxproj" />
+  <Project Path="二叉树的层次遍历/二叉树的层次遍历.vcxproj" Id="397f1b28-d3cc-4acd-bec0-0cb9e90d4157" />
 </Solution>
