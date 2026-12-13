@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="图的创建和遍历/图的创建和遍历.vcxproj" Id="a92cbc62-8ec5-417b-8ae4-29344f0428b8" />
+</Solution>
